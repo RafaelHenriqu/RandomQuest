@@ -1,7 +1,6 @@
 # 🎲 Random Quest
-````
 Uma aplicação web feita para estudo, visando simplificar a ação de escolher a próxima matéria a ser estudada.
-````
+
 ## 🚀 Funcionalidades
 ### 🌠 Escolha aleatória
 
